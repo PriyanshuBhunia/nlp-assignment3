@@ -1,9 +1,9 @@
 # Assignment 3 – Neural NLP: Text Generation & Machine Translation
 
 > **Course**: Natural Language Processing
-> **Author**: [Your Name]
-> **Student ID**: [Your Student ID]
-> **Submission**: GitHub repository link submitted on Moodle
+> **Author**: Priyanshu Bhunia
+> **Student ID**: 2221557
+> **Submission**: GitHub 
 
 ---
 
